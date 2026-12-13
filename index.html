@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <meta name="theme-color" content="#211027">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <title>Invitación XV</title>
+  <link rel="stylesheet" href="./styles.css?v=mj-01">
+</head>
+<body class="locked">
+  <div id="intro" class="intro">
+    <div class="intro-scene">
+      <img id="introPhoto" class="intro-photo" alt="Mensajero real entregando la invitación">
+      <div class="intro-photo-shade"></div>
+
+      <div class="intro-copy">
+        <strong id="introName">María Julia</strong>
+        <p id="introMessage">Tiene algo muy especial que compartir contigo.</p>
+      </div>
+
+      <button id="openInvitation"
+              class="seal-hotspot"
+              type="button"
+              aria-label="Tocar el sello rojo para abrir la invitación">
+        <span class="seal-touch-area" aria-hidden="true">
+          <span class="seal-ring"></span>
+          <span class="seal-ring seal-ring-delay"></span>
+        </span>
+        <span class="seal-instruction" aria-hidden="true">
+          <strong id="introInstruction">Toca el sello para descubrir tu invitación</strong>
+        </span>
+      </button>
+    </div>
+  </div>
+
+  <div class="progress"><span id="progressBar"></span></div>
+  <button id="musicButton" class="floating-button" aria-label="Activar música">♫</button>
+  <audio id="music" loop preload="none"></audio>
+
+  <main id="siteRoot" class="site">
+    <section id="heroSection" class="hero-expansion">
+      <div id="heroSticky" class="hero-sticky">
+        <div id="heroMedia" class="hero-media">
+          <img id="heroPhoto" class="hero-photo" alt="">
+          <div class="hero-overlay"></div>
+          <div id="heroCopy" class="hero-copy">
+            <div class="eyebrow">Una noche inolvidable</div>
+            <div class="roman">XV</div>
+            <h1 id="heroName">María Julia</h1>
+            <p id="heroMessage"></p>
+            <div class="scroll-cue">Desliza para descubrir ↓</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark quote-section">
+      <div class="quote-card reveal">
+        <span class="quote-mark">“</span>
+        <p id="quoteText"></p>
+        <small id="dateText"></small>
+      </div>
+    </section>
+
+    <section id="familySection" class="section light family-section">
+      <div class="center reveal">
+        <div class="eyebrow wine">Con la bendición de mis padres</div>
+        <ul id="parentsList" class="family-list"></ul>
+        <div class="eyebrow wine">Y en compañía de mis padrinos</div>
+        <ul id="godparentsList" class="family-list"></ul>
+      </div>
+    </section>
+
+    <section class="section date-section">
+      <div class="date-shell reveal">
+        <div class="eyebrow">Reserva la fecha</div>
+        <div class="date-lockup">
+          <div id="dateDay" class="date-day">15</div>
+          <div class="date-side">
+            <div id="dateMonth" class="date-month">ENERO</div>
+            <div id="dateYear" class="date-year">2027</div>
+          </div>
+        </div>
+
+        <div class="countdown-premium">
+          <span class="countdown-label">Faltan</span>
+          <strong><span id="days">000</span> días</strong>
+          <span class="countdown-sub">
+            <b id="hours">00</b> h · <b id="minutes">00</b> min · <b id="seconds">00</b> s
+          </span>
+        </div>
+
+        <div class="countdown-line" aria-hidden="true">
+          <span id="countdownProgress"></span>
+        </div>
+        <p class="countdown-emotion">La espera también forma parte de la historia.</p>
+      </div>
+    </section>
+
+    <section id="storySection" class="section light story-section">
+      <div class="story-immersive">
+        <div id="storyMedia" class="story-media reveal">
+          <img id="storyPhoto" class="story-photo" loading="lazy" decoding="async" alt="">
+          <div class="story-glow"></div>
+        </div>
+        <div id="storyCopy" class="story-copy reveal">
+          <div class="eyebrow wine">Mi historia continúa</div>
+          <h2 id="storyTitle"></h2>
+          <p id="storyText" class="muted-dark"></p>
+          <div id="storySignature" class="story-signature">María Julia · XV años</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="locationsSection" class="section light alt locations-section">
+      <div class="center reveal locations-heading">
+        <div class="eyebrow wine">Dónde y cuándo</div>
+        <h2>La celebración</h2>
+        <p class="section-lead">Dos escenarios para una misma historia.</p>
+      </div>
+      <div id="locations" class="locations-cinema"></div>
+    </section>
+
+    <section id="momentsSection" class="section dark timeline-section">
+      <div class="timeline-heading reveal">
+        <div class="eyebrow">El ritmo de la noche</div>
+        <h2>Itinerario</h2>
+        <p>Cada momento se irá revelando mientras recorres la celebración.</p>
+      </div>
+
+      <div class="timeline-wrap">
+        <div class="timeline-rail" aria-hidden="true">
+          <span id="timelineFill"></span>
+        </div>
+        <div id="timeline" class="timeline"></div>
+      </div>
+
+      <div class="timeline-closing reveal">
+        <span class="timeline-closing-dot"></span>
+        <p>Te esperamos para celebrar juntos.</p>
+      </div>
+    </section>
+
+    <section id="gallerySection" class="section gallery-section">
+      <div id="galleryBackdropA" class="gallery-backdrop layer-a" aria-hidden="true"></div>
+      <div id="galleryBackdropB" class="gallery-backdrop layer-b" aria-hidden="true"></div>
+
+      <div class="center reveal gallery-heading">
+        <div class="eyebrow">Un poco de mí</div>
+        <h2>Capítulos antes del gran día</h2>
+        <p class="gallery-intro">Una historia visual que cambia de ritmo, detalle y personalidad.</p>
+      </div>
+
+      <div id="galleryCarousel"
+           class="story-carousel reveal"
+           role="region"
+           aria-roledescription="carrusel"
+           aria-label="Historia visual">
+        <div id="galleryStage" class="story-stage">
+          <div id="gallery" class="story-track"></div>
+        </div>
+
+        <div class="story-caption">
+          <span id="galleryChapter" class="story-chapter">CAPÍTULO 01</span>
+          <h3 id="galleryTitle"></h3>
+          <p id="galleryText"></p>
+        </div>
+
+        <div class="story-progress">
+          <span id="galleryProgress"></span>
+        </div>
+        <p class="gallery-hint">Continúa descubriendo mi historia</p>
+      </div>
+    </section>
+
+    <section id="detailsSection" class="section light details-section">
+      <div class="center reveal">
+        <div class="eyebrow wine">Antes de venir</div>
+        <h2>Los detalles</h2>
+        <p class="section-lead">Cada tarjeta se asoma para que descubras que hay algo más.</p>
+      </div>
+
+      <div id="detailDeck" class="detail-deck reveal" role="region" aria-label="Detalles de la celebración">
+        <div id="detailViewport" class="detail-viewport">
+          <div id="detailTrack" class="detail-track">
+            <article id="dressCodeCard" class="detail-card detail-card-dress">
+              <img id="dressCodePhoto" class="detail-photo" loading="lazy" decoding="async" alt="Inspiración de código de vestimenta">
+              <div class="detail-photo-shade"></div>
+              <div class="detail-sheen" aria-hidden="true"></div>
+              <div class="detail-card-body">
+                <div class="detail-kicker">01 · Estilo</div>
+                <div class="detail-icon">◇</div>
+                <h3>Código de vestimenta</h3>
+                <p id="dressCodeText"></p>
+              </div>
+            </article>
+
+            <article id="giftsCard" class="detail-card detail-card-gifts">
+              <img id="giftsPhoto" class="detail-photo" loading="lazy" decoding="async" alt="Mesa de regalos">
+              <div class="detail-photo-shade"></div>
+              <div class="detail-sparkles" aria-hidden="true"></div>
+              <div class="detail-card-body">
+                <div class="detail-kicker">02 · Detalles</div>
+                <div class="detail-icon">✧</div>
+                <h3>Mesa de regalos</h3>
+                <p id="giftsText"></p>
+                <a id="giftsLink" class="btn detail-link" target="_blank" rel="noopener">Ver mesa de regalos ↗</a>
+              </div>
+            </article>
+          </div>
+
+          <button id="detailPrev" class="detail-nav detail-prev" type="button" aria-label="Detalle anterior">←</button>
+          <button id="detailNext" class="detail-nav detail-next" type="button" aria-label="Detalle siguiente">→</button>
+        </div>
+
+        <div class="detail-progress-row">
+          <span id="detailCounter">1 / 2</span>
+          <div class="detail-progress"><span id="detailProgress"></span></div>
+        </div>
+        <p class="detail-hint">Desliza o toca las flechas</p>
+      </div>
+    </section>
+
+    <section id="finaleSection" class="finale-section">
+      <img id="finalePhoto" class="finale-photo" loading="lazy" decoding="async" alt="Cierre de la invitación">
+      <div class="finale-shade"></div>
+      <div class="finale-content reveal">
+        <div class="eyebrow">Antes de confirmar</div>
+        <h2 id="finaleName">María Julia</h2>
+        <div class="finale-xv">XV AÑOS</div>
+        <p id="finaleDate">15 de enero de 2027</p>
+        <p id="finalePlace"></p>
+        <div class="finale-line"></div>
+        <p id="finalePhrase" class="finale-phrase">Gracias por formar parte de esta historia.</p>
+        <small id="finaleBrand">Creado con YRW Events</small>
+      </div>
+    </section>
+
+    <section class="section rsvp-section" id="rsvp">
+      <div class="rsvp-card reveal">
+        <div class="final-mark" id="finalInitial">M</div>
+        <div class="eyebrow">RSVP</div>
+        <h2>¿Nos acompañas?</h2>
+        <div id="eventContactBox" class="event-contact-box" hidden>
+          <span class="event-contact-title">¿Deseas más información sobre el evento?</span>
+          <span class="event-contact-copy">Escríbenos a</span>
+          <a id="eventContactEmail" href="#"></a>
+        </div>
+        <p id="rsvpStatus" class="rsvp-status">Elige una respuesta.</p>
+        <div class="rsvp-buttons">
+          <button class="btn btn-confirm" data-response="Confirmo">✓ Confirmo</button>
+          <button class="btn btn-light" data-response="No asistiré">No asistiré</button>
+        </div>
+        <button id="exitButton" class="btn btn-exit" type="button" hidden>Salir</button>
+        <div class="extra-actions">
+          <button id="calendarButton" class="btn btn-ghost">＋ Agregar al calendario</button>
+          <button id="copyButton" class="btn btn-ghost">Copiar datos</button>
+        </div>
+      </div>
+    </section>
+
+    <footer id="footerText" class="site-footer">
+      <div id="footerBrand" class="footer-brand"></div>
+      <div id="footerService" class="footer-service"></div>
+      <a id="footerContact" class="footer-contact" href="#"></a>
+    </footer>
+  </main>
+
+  <div id="thankYouScreen" class="thankyou-screen" hidden>
+    <img id="thankYouPhoto" class="thankyou-photo" alt="">
+    <div class="thankyou-shade"></div>
+    <div class="thankyou-shell">
+      <div class="eyebrow">Gracias</div>
+      <h2 id="thankYouTitle">Gracias por tu respuesta</h2>
+      <p id="thankYouText">Hemos recibido tu respuesta.</p>
+      <div class="thankyou-summary">
+        <strong id="thankYouName">María Julia · XV Años</strong>
+        <span id="thankYouDate">15 de enero de 2027</span>
+        <span id="thankYouPlace"></span>
+      </div>
+      <div class="thankyou-signature" id="thankYouSignature">Nos vemos muy pronto.</div>
+      <small>Creado con YRW Events</small>
+    </div>
+  </div>
+
+  <div id="rsvpModal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="rsvpModalTitle">
+      <button class="modal-close" type="button" aria-label="Cerrar" data-close-modal>×</button>
+      <div class="eyebrow wine">Confirmación de asistencia</div>
+      <h2 id="rsvpModalTitle">Tus datos</h2>
+      <p class="modal-intro">
+        Completa estos datos para enviar tu respuesta al anfitrión.
+        La invitación no los guarda en una base de datos.
+      </p>
+
+      <form id="rsvpForm">
+        <input type="hidden" id="rsvpResponse" name="respuesta" value="Confirmo">
+
+        <div class="form-field">
+          <label for="guestName">Nombre completo</label>
+          <input id="guestName" name="nombre" type="text" autocomplete="name" required maxlength="100"
+                 placeholder="Ej. Ana García López">
+        </div>
+
+        <div class="form-field">
+          <label for="guestEmail">Correo electrónico</label>
+          <input id="guestEmail" name="correo" type="email" autocomplete="email" required maxlength="120"
+                 placeholder="nombre@correo.com">
+        </div>
+
+        <div class="form-field">
+          <label for="guestWhatsapp">Número de WhatsApp</label>
+          <input id="guestWhatsapp" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" required maxlength="25"
+                 placeholder="Ej. +52 427 123 4567">
+        </div>
+
+        <div class="form-field">
+          <label for="guestComments">Comentarios <span class="optional-label">(opcional)</span></label>
+          <textarea id="guestComments"
+                    name="comentarios"
+                    rows="3"
+                    maxlength="280"
+                    placeholder="Escribe un mensaje breve para la familia…"></textarea>
+          <small class="field-note">Máximo 280 caracteres.</small>
+        </div>
+
+        <div class="hp-field" aria-hidden="true">
+          <label for="website">Sitio web</label>
+          <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+
+        <p id="formStatus" class="form-status"></p>
+
+        <button id="submitRSVP" type="submit" class="btn btn-confirm form-submit">
+          Enviar confirmación
+        </button>
+        <p class="privacy-note">
+          Los datos se envían por correo al destinatario configurado. Este prototipo no usa
+          una base de datos ni Google Sheets.
+        </p>
+      </form>
+    </div>
+  </div>
+
+<script src="./config.js?v=mj-01"></script>
+<script src="./app.js?v=mj-01"></script>
+</body>
+</html>
