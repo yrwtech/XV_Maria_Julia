@@ -122,7 +122,7 @@ window.INVITACION = {
     archivo: "./assets/audio/musica.mp3"
   },
 
-  rsvpEndpoint: "",
+  rsvpEndpoint: "https://script.google.com/macros/s/AKfycbzdIt8Nv1Uk66RlXbT28s9N7BF2Rsvg-K_FhXjVVcWEYkfgEDH6V6-l5eb6RQVOE8xj/exec",
 
   rsvp: {
     confirmacion: "Confirmo",
