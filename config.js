@@ -34,7 +34,7 @@ window.INVITACION = {
 
   historia: {
     titulo: "Una nueva etapa comienza.",
-    texto: "Después de tantos sueños, risas y momentos compartidos, llega una noche que quiero vivir rodeada de las personas que forman parte de mi historia.",
+    texto: "Quiero dar gracias a Dios y a mis queridos padres por este bello momento en mi vida. Estoy muy agradecida por esta nueva etapa, y quiero compartir este momento tan especial, mis 15 años, en compañía de todas las personas que más amo. Gracias por ser parte de este bello momento.",
     foto: "./assets/fotos/historia.jpg"
   },
 
@@ -53,7 +53,7 @@ window.INVITACION = {
       nombre: "Salón MH",
       direccion: "Calle Mariano Abasolo · Tierra Blanca, Veracruz",
       mapa: "",
-      foto: "./assets/fotos/recepcion.jpg"
+      foto: "./assets/fotos/detalle-corona.jpg"
     }
   ],
 
