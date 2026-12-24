@@ -51,7 +51,7 @@ window.INVITACION = {
       tipo: "Recepción",
       hora: "19:30 h",
       nombre: "Salón MH",
-      direccion: "Calle Abasolo",
+      direccion: "Calle Mariano Abasolo · Tierra Blanca, Veracruz",
       mapa: "",
       foto: "./assets/fotos/recepcion.jpg"
     }
