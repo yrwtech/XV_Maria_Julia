@@ -208,7 +208,7 @@ function render(){
 
   if(!C.dressCode?.activo&&!C.regalos?.activo)hide("#detailsSection");
   if(!C.dressCode?.activo)hide("#dressCodeCard");
-  if(C.regalos?.activo)$("#giftsLink").href=C.regalos.enlace; else hide("#giftsCard");
+  if(C.regalos?.activo){if(C.regalos.enlace)$("#giftsLink").href=C.regalos.enlace; else hide("#giftsLink")}else hide("#giftsCard");
 
   if(C.musica?.activa)$("#music").src=C.musica.archivo; else hide("#musicButton");
   renderRuntimeContact();
@@ -481,6 +481,9 @@ function initDetailDeck(){
     paint(true);
   };
 
+  if(cards.length<2){
+    [prev,next,$(".detail-progress-row"),$(".detail-hint"),$("#detailsSection .section-lead")].forEach(e=>{if(e)e.style.display="none"});
+  }
   prev.addEventListener("click",()=>go(current-1));
   next.addEventListener("click",()=>go(current+1));
 

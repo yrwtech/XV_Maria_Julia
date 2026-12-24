@@ -49,9 +49,9 @@ window.INVITACION = {
     },
     {
       tipo: "Recepción",
-      hora: "Después de la misa",
+      hora: "19:30 h",
       nombre: "Salón MH",
-      direccion: "",
+      direccion: "Calle Abasolo",
       mapa: "",
       foto: "./assets/fotos/recepcion.jpg"
     }
@@ -59,42 +59,18 @@ window.INVITACION = {
 
   itinerario: [
     { fecha: "2027-01-15", hora: "19:00", titulo: "Misa", descripcion: "Iglesia de Cristo", icono: "iglesia" },
-    { fecha: "2027-01-15", hora: "Después", titulo: "Recepción", descripcion: "Salón MH", icono: "estrella" }
+    { fecha: "2027-01-15", hora: "19:30", titulo: "Recepción", descripcion: "Salón MH", icono: "estrella" }
   ],
 
   galeria: {
     activa: true,
     capitulos: [
-      {
-        foto: "./assets/fotos/galeria-01.jpg",
-        titulo: "La gran presentación",
-        texto: "El vestido, la elegancia y ese instante en que todo comienza."
-      },
-      {
-        foto: "./assets/fotos/galeria-02.jpg",
-        titulo: "Mi propia forma de brillar",
-        texto: "Un toque contemporáneo, actitud y personalidad para romper la pose clásica."
-      },
-      {
-        foto: "./assets/fotos/galeria-03.jpg",
-        titulo: "Movimiento",
-        texto: "El vestido cobra vida cuando la fotografía deja de ser una pose."
-      },
-      {
-        foto: "./assets/fotos/detalle-zapatos.jpg",
-        titulo: "Los pequeños detalles",
-        texto: "Zapatos, textura y accesorios: la historia también vive en lo que casi pasa desapercibido."
-      },
-      {
-        foto: "./assets/fotos/detalle-corona.jpg",
-        titulo: "La corona",
-        texto: "Un instante íntimo antes de salir y convertirse en protagonista."
-      },
-      {
-        foto: "./assets/fotos/detalle-ramo.jpg",
-        titulo: "Entre mis manos",
-        texto: "El ramo, la joyería y los detalles completan la memoria del gran día."
-      }
+      { foto: "./assets/fotos/galeria-01.jpg", titulo: "La gran presentación", texto: "El vestido, la elegancia y ese instante en que todo comienza." },
+      { foto: "./assets/fotos/galeria-02.jpg", titulo: "Un momento para mí", texto: "Un instante de calma antes de la celebración." },
+      { foto: "./assets/fotos/galeria-03.jpg", titulo: "Camino a mis XV", texto: "Cada paso guarda un poco de ilusión." },
+      { foto: "./assets/fotos/detalle-vestido.jpg", titulo: "El vestido", texto: "Brillo y detalles para un día único." },
+      { foto: "./assets/fotos/detalle-corona.jpg", titulo: "La corona", texto: "Un detalle que hace único este momento." },
+      { foto: "./assets/fotos/detalle-ramo.jpg", titulo: "Entre mis manos", texto: "El ramo que me acompaña en el gran día." }
     ]
   },
 
@@ -105,10 +81,10 @@ window.INVITACION = {
   },
 
   regalos: {
-    activo: false,
-    texto: "Tu presencia es mi mejor regalo. Si deseas tener un detalle conmigo, puedes consultar mi mesa de regalos.",
+    activo: true,
+    texto: "Tu presencia es mi mejor regalo. Si deseas hacerme un pequeño regalito, te agradecería que fuera en efectivo.",
     enlace: "",
-    foto: ""
+    foto: "./assets/fotos/regalos.jpg"
   },
 
   finale: {
